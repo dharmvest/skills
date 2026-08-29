@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:bc8cff&height=170&section=header&text=skills&fontSize=52&fontAlignY=34&desc=four%20production%20agent%20skills%20%C2%B7%20installable%20%C2%B7%20auditable&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+
 # skills
 
 Four skills I use daily with my coding agent, packaged for `~/.agents/skills/`. Each one is a folder with a `SKILL.md` — the trigger conditions plus the actual method — and, where the method needs it, a `references/` directory the agent reads on demand. Copy a folder in, restart, and the behavior shows up in every session. That's it.
@@ -31,3 +33,11 @@ A skill is just markdown. The `description` line in the YAML frontmatter is the 
 ## license
 
 MIT
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dharmvest/skills/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dharmvest/skills/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution grid snake" src="https://raw.githubusercontent.com/dharmvest/skills/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
