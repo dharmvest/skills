@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:bc8cff&height=170&section=header&text=skills&fontSize=52&fontAlignY=34&desc=four%20production%20agent%20skills%20%C2%B7%20installable%20%C2%B7%20auditable&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+
 # skills
 
 四个我每天在编码 agent 里真实使用的技能，打包放进 `~/.agents/skills/` 即装即用。每个技能是一个文件夹：`SKILL.md` 写清触发条件和具体方法论，方法需要的地方配 `references/` 目录供 agent 按需加载。拷进去，重启 agent，行为就在每次会话里出现了。就这么简单。（English readme: [README.md](README.md)）
@@ -31,3 +33,11 @@ cp -r skills/cross-longitudinal-research ~/.agents/skills/
 ## 许可
 
 MIT
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dharmvest/skills/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dharmvest/skills/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution grid snake" src="https://raw.githubusercontent.com/dharmvest/skills/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
